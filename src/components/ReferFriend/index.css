@@ -1,0 +1,73 @@
+.refer-container{
+  background:#ffffff;
+  margin-top:30px;
+  padding:24px;
+  border-radius:16px;
+  width: 70%;
+  box-shadow:0 2px 10px rgba(15,23,42,.06);
+}
+
+.refer-heading{
+  font-size:28px;
+  color:#0f172a;
+  margin-bottom:24px;
+}
+
+.refer-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px;
+}
+
+.refer-box{
+  display:flex;
+  flex-direction:column;
+}
+
+.refer-label{
+  font-size:12px;
+  color:#64748b;
+  letter-spacing:1px;
+  font-weight:600;
+  margin-bottom:8px;
+}
+
+.copy-container{
+  display:flex;
+}
+
+.refer-input{
+  flex:1;
+  height:48px;
+  border:1px solid #dbe3ef;
+  border-radius:10px 0 0 10px;
+  padding:0 16px;
+  outline:none;
+  font-size:15px;
+  color:#0f172a;
+  background:#ffffff;
+}
+
+.copy-btn{
+  width:90px;
+  border:none;
+  background:#6d4df2;
+  color:#ffffff;
+  font-weight:600;
+  border-radius:0 10px 10px 0;
+  cursor:pointer;
+  transition:.3s;
+}
+
+
+@media screen and (max-width:768px){
+
+.refer-grid{
+grid-template-columns:1fr;
+}
+
+.copy-btn{
+width:80px;
+}
+
+}

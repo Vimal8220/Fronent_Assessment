@@ -1,0 +1,73 @@
+.details-container {
+    padding: 40px;
+    background: #f5f7fb;
+    min-height: 100vh;
+    background-color: #e6e6ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    color: #6d4df2;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.page-heading {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.page-description {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.details-card {
+    background: #fff;
+    width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .06);
+}
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.service-badge {
+    background: #eef2ff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: #5b5cf0;
+    font-weight: 600;
+}
+
+.detail-row {
+    display: flex;
+    padding: 18px 0;
+    border-top: 1px solid #edf2f7;
+}
+
+.detail-row p {
+    width: 180px;
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.detail-row h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
